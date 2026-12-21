@@ -56,19 +56,19 @@ const Contact = () => {
               <div className="text-slate-300 font-light leading-relaxed space-y-3">
                 <div className="flex flex-col">
                     <span className="text-white">Mr. Guruprasath S</span>
-                    <a href="tel:+919597136646" className="hover:text-primary transition-colors text-sm">(+91) 8754128158</a>
+                    <a href="tel:+918754128158" className="hover:text-primary transition-colors text-sm">(+91) 8754128158</a>
                 </div>
                 <div className="flex flex-col">
                     <span className="text-white">Mrs. Saranya R</span>
-                    <a href="tel:+919597136646" className="hover:text-primary transition-colors text-sm">(+91) 8248917184</a>
+                    <a href="tel:+918248917184" className="hover:text-primary transition-colors text-sm">(+91) 8248917184</a>
                 </div>
                 <div className="flex flex-col">
                     <span className="text-white">Mrs. Kanimozhi S</span>
-                    <a href="tel:+918098378814" className="hover:text-primary transition-colors text-sm">(+91) 9080344043</a>
+                    <a href="tel:+919080344043" className="hover:text-primary transition-colors text-sm">(+91) 9080344043</a>
                 </div>
                 <div className="flex flex-col">
                     <span className="text-white">Mrs. Krishna Sree K </span>
-                    <a href="tel:+919597136646" className="hover:text-primary transition-colors text-sm">(+91) 9042980980</a>
+                    <a href="tel:+919042980980" className="hover:text-primary transition-colors text-sm">(+91) 9042980980</a>
                 </div>
               </div>
             </motion.div>
