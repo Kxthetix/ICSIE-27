@@ -122,7 +122,7 @@ const Hero = () => {
               <div className="icon-badge mb-6 w-16 h-16 text-blue-400">
                 <Calendar className="w-8 h-8" />
               </div>
-              <h3 className="font-display text-4xl md:text-4xl text-white mb-3 font-semibold">February 10, 2026</h3>
+              <h3 className="font-display text-4xl md:text-4xl text-white mb-3 font-semibold">February 10, 2027</h3>
               <p className="text-slate-400 text-base uppercase tracking-widest group-hover:text-orange-500 transition-colors">Conference Date</p>
             </motion.div>
 
