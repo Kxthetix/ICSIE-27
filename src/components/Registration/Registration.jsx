@@ -67,7 +67,7 @@ const Registration = () => {
 
               <div className="mt-12 flex justify-center">
                 <a 
-                  href="https://docs.google.com/forms/d/e/1FAIpQLSevwYyIFuyLuTAb9NdUxFPrTHvv8UNL8PTN18eRFq7IlxJYHA/viewform" 
+                  href=""
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="btn-professional-filled block w-full md:w-auto md:inline-block px-12 text-center hover:bg-secondary hover:border-secondary transition-colors duration-300"

@@ -97,7 +97,7 @@ const Hero = () => {
             className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-24"
           >
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSevwYyIFuyLuTAb9NdUxFPrTHvv8UNL8PTN18eRFq7IlxJYHA/viewform"
+              href=""
               target="_blank"
               rel="noopener noreferrer"
               className="btn-professional-filled group flex items-center"
